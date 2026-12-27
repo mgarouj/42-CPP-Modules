@@ -10,11 +10,9 @@ std::string	AddSpaces(int n)
 {
 	std::string	str;
 
-    if (n == 10)
-        return (str);
-	while (n < 10)
+    while (n < 10)
     {
-		str.append(" ");
+        str.append(" ");
         n++;
     }
 	return (str);
